@@ -8,7 +8,7 @@ Ten fictional cyberpunk rally cars, rebuilt part by part as closed SolidCraft so
 
 [![CI status](https://github.com/Sunwood-ai-labs/cyberpunk-rally-cad/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sunwood-ai-labs/cyberpunk-rally-cad/actions/workflows/ci.yml) [![Latest release](https://img.shields.io/github/v/release/Sunwood-ai-labs/cyberpunk-rally-cad)](https://github.com/Sunwood-ai-labs/cyberpunk-rally-cad/releases/latest) [![MIT license](https://img.shields.io/github/license/Sunwood-ai-labs/cyberpunk-rally-cad)](https://github.com/Sunwood-ai-labs/cyberpunk-rally-cad/blob/main/LICENSE)
 
-[![English README](https://img.shields.io/badge/README-English-52d6c8)](README.md) [![日本語 README](https://img.shields.io/badge/README-日本語-52d6c8)](README.ja.md) [![Live 3D garage](https://img.shields.io/badge/Live-3D%20garage-ededed)](https://sunwood-ai-labs.github.io/cyberpunk-rally-cad/)
+[![English README](https://img.shields.io/badge/README-English-52d6c8)](README.md) [![日本語 README](https://img.shields.io/badge/README-日本語-52d6c8)](README.ja.md) [![Live 3D garage](https://img.shields.io/badge/Live-3D%20garage-ededed)](https://sunwood-ai-labs.github.io/cyberpunk-rally-cad/?lang=en)
 
 </div>
 
@@ -21,11 +21,10 @@ Ten fictional cyberpunk rally cars, rebuilt part by part as closed SolidCraft so
 
 ## 🎬 Live demo
 
-Open the [3D garage](https://sunwood-ai-labs.github.io/cyberpunk-rally-cad/) and pick a vehicle on the left. Drag the divider to compare the draft (left) with the CAD (right). Keys: ← → switch vehicles, 1–4 switch the view mode, V cycles the viewpoint.
+Open the [3D garage](https://sunwood-ai-labs.github.io/cyberpunk-rally-cad/?lang=en) and pick a vehicle on the left. Drag the divider to compare the draft (left) with the CAD (right). Keys: ← → switch vehicles, 1–4 switch the view mode, V cycles the viewpoint.
 
-<img src="assets/readme/demo-desktop.png" alt="3D garage on a desktop screen: draft and CAD of one vehicle split by a divider, with the vehicle list and specs" width="100%">
+<img src="assets/readme/demo-desktop.en.png" alt="3D garage on a desktop screen: draft and CAD of one vehicle split by a divider, with the vehicle list and specs" width="100%">
 
-<img src="assets/readme/demo-mobile.png" alt="3D garage on a phone screen" width="320">
 
 ## 🚗 Vehicles
 
@@ -48,11 +47,13 @@ Dimensions are the STEP bounding box in millimetres. IoU is the silhouette inter
 
 ## 🖼️ Gallery
 
-Each vehicle: the AI concept image, then the draft (left) beside the CAD (right).
+Each vehicle: the AI concept image, the 3D draft beside its CAD, and the six-view comparison sheet.
 
 ### 01 KAGERO-86
 
 <img src="img/01.jpg" alt="KAGERO-86 concept image" width="480">
+
+<img src="assets/gallery/01.en.jpg" alt="KAGERO-86 3D draft (left) and CAD (right)" width="100%">
 
 <img src="cars/01_kagero86/compare_draft_vs_cad.png" alt="KAGERO-86 draft vs CAD" width="100%">
 
@@ -60,11 +61,15 @@ Each vehicle: the AI concept image, then the draft (left) beside the CAD (right)
 
 <img src="img/02.jpg" alt="SAND-VIPER X concept image" width="480">
 
+<img src="assets/gallery/02.en.jpg" alt="SAND-VIPER X 3D draft (left) and CAD (right)" width="100%">
+
 <img src="cars/02_sand_viper/compare_draft_vs_cad.png" alt="SAND-VIPER X draft vs CAD" width="100%">
 
 ### 03 MAME-GT9
 
 <img src="img/03.jpg" alt="MAME-GT9 concept image" width="480">
+
+<img src="assets/gallery/03.en.jpg" alt="MAME-GT9 3D draft (left) and CAD (right)" width="100%">
 
 <img src="cars/03_mame_gt9/compare_draft_vs_cad.png" alt="MAME-GT9 draft vs CAD" width="100%">
 
@@ -72,11 +77,15 @@ Each vehicle: the AI concept image, then the draft (left) beside the CAD (right)
 
 <img src="img/04.jpg" alt="FROST-HUSKY 6X6 concept image" width="480">
 
+<img src="assets/gallery/04.en.jpg" alt="FROST-HUSKY 6X6 3D draft (left) and CAD (right)" width="100%">
+
 <img src="cars/04_frost_husky/compare_draft_vs_cad.png" alt="FROST-HUSKY 6X6 draft vs CAD" width="100%">
 
 ### 05 AKATSUKI-V12
 
 <img src="img/05.jpg" alt="AKATSUKI-V12 concept image" width="480">
+
+<img src="assets/gallery/05.en.jpg" alt="AKATSUKI-V12 3D draft (left) and CAD (right)" width="100%">
 
 <img src="cars/05_akatsuki/compare_draft_vs_cad.png" alt="AKATSUKI-V12 draft vs CAD" width="100%">
 
@@ -84,11 +93,15 @@ Each vehicle: the AI concept image, then the draft (left) beside the CAD (right)
 
 <img src="img/06.jpg" alt="PHANTOM-STRIDER concept image" width="480">
 
+<img src="assets/gallery/06.en.jpg" alt="PHANTOM-STRIDER 3D draft (left) and CAD (right)" width="100%">
+
 <img src="cars/06_phantom_strider/compare_draft_vs_cad.png" alt="PHANTOM-STRIDER draft vs CAD" width="100%">
 
 ### 07 IRON-RONIN 77
 
 <img src="img/07.jpg" alt="IRON-RONIN 77 concept image" width="480">
+
+<img src="assets/gallery/07.en.jpg" alt="IRON-RONIN 77 3D draft (left) and CAD (right)" width="100%">
 
 <img src="cars/07_iron_ronin/compare_draft_vs_cad.png" alt="IRON-RONIN 77 draft vs CAD" width="100%">
 
@@ -96,17 +109,23 @@ Each vehicle: the AI concept image, then the draft (left) beside the CAD (right)
 
 <img src="img/08.jpg" alt="CHITIN-R concept image" width="480">
 
+<img src="assets/gallery/08.en.jpg" alt="CHITIN-R 3D draft (left) and CAD (right)" width="100%">
+
 <img src="cars/08_chitin_r/compare_draft_vs_cad.png" alt="CHITIN-R draft vs CAD" width="100%">
 
 ### 09 NOMAD-BOX 4X4
 
 <img src="img/09.jpg" alt="NOMAD-BOX 4X4 concept image" width="480">
 
+<img src="assets/gallery/09.en.jpg" alt="NOMAD-BOX 4X4 3D draft (left) and CAD (right)" width="100%">
+
 <img src="cars/09_nomad_box/compare_draft_vs_cad.png" alt="NOMAD-BOX 4X4 draft vs CAD" width="100%">
 
 ### 10 SOLARIS-ZERO
 
 <img src="img/10.jpg" alt="SOLARIS-ZERO concept image" width="480">
+
+<img src="assets/gallery/10.en.jpg" alt="SOLARIS-ZERO 3D draft (left) and CAD (right)" width="100%">
 
 <img src="cars/10_solaris_zero/compare_draft_vs_cad.png" alt="SOLARIS-ZERO draft vs CAD" width="100%">
 
@@ -140,7 +159,7 @@ Every file is covered by a SHA-256 in the manifest. The check below also reads e
 
 ~~~sh
 uv run scripts/validate.py
-uv run scripts/lint_readme_polish.py --repo . --require-demo
+uv run scripts/lint_readme_polish.py --repo .
 ~~~
 
 The same checks run in CI on every push.

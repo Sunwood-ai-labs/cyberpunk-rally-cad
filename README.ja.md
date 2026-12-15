@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/readme/header.png" alt="Cyberpunk Rally CAD: AIが描いたラリーカー10台を、部品ごとのSolidCraft CADに組み直しました" width="100%">
+<img src="assets/readme/header.ja.png" alt="Cyberpunk Rally CAD: AIが描いたラリーカー10台を、部品ごとのSolidCraft CADに組み直しました" width="100%">
 
 # Cyberpunk Rally CAD
 
@@ -25,7 +25,6 @@
 
 <img src="assets/readme/demo-desktop.png" alt="デスクトップ幅の3Dガレージ。境界線で分けた下書きとCAD、車両一覧と諸元" width="100%">
 
-<img src="assets/readme/demo-mobile.png" alt="スマートフォン幅の3Dガレージ" width="320">
 
 ## 🚗 車両一覧
 
@@ -48,11 +47,13 @@
 
 ## 🖼️ ギャラリー
 
-各車両のAIコンセプト画像と、下書き(左)とCAD(右)の比較です。
+各車両のAIコンセプト画像、3D下書きとCADの並置、6面の比較シートです。
 
 ### 01 KAGERO-86
 
 <img src="img/01.jpg" alt="KAGERO-86 コンセプト画像" width="480">
+
+<img src="assets/gallery/01.jpg" alt="KAGERO-86 3D下書き(左)とCAD(右)" width="100%">
 
 <img src="cars/01_kagero86/compare_draft_vs_cad.png" alt="KAGERO-86 下書きとCADの比較" width="100%">
 
@@ -60,11 +61,15 @@
 
 <img src="img/02.jpg" alt="SAND-VIPER X コンセプト画像" width="480">
 
+<img src="assets/gallery/02.jpg" alt="SAND-VIPER X 3D下書き(左)とCAD(右)" width="100%">
+
 <img src="cars/02_sand_viper/compare_draft_vs_cad.png" alt="SAND-VIPER X 下書きとCADの比較" width="100%">
 
 ### 03 MAME-GT9
 
 <img src="img/03.jpg" alt="MAME-GT9 コンセプト画像" width="480">
+
+<img src="assets/gallery/03.jpg" alt="MAME-GT9 3D下書き(左)とCAD(右)" width="100%">
 
 <img src="cars/03_mame_gt9/compare_draft_vs_cad.png" alt="MAME-GT9 下書きとCADの比較" width="100%">
 
@@ -72,11 +77,15 @@
 
 <img src="img/04.jpg" alt="FROST-HUSKY 6X6 コンセプト画像" width="480">
 
+<img src="assets/gallery/04.jpg" alt="FROST-HUSKY 6X6 3D下書き(左)とCAD(右)" width="100%">
+
 <img src="cars/04_frost_husky/compare_draft_vs_cad.png" alt="FROST-HUSKY 6X6 下書きとCADの比較" width="100%">
 
 ### 05 AKATSUKI-V12
 
 <img src="img/05.jpg" alt="AKATSUKI-V12 コンセプト画像" width="480">
+
+<img src="assets/gallery/05.jpg" alt="AKATSUKI-V12 3D下書き(左)とCAD(右)" width="100%">
 
 <img src="cars/05_akatsuki/compare_draft_vs_cad.png" alt="AKATSUKI-V12 下書きとCADの比較" width="100%">
 
@@ -84,11 +93,15 @@
 
 <img src="img/06.jpg" alt="PHANTOM-STRIDER コンセプト画像" width="480">
 
+<img src="assets/gallery/06.jpg" alt="PHANTOM-STRIDER 3D下書き(左)とCAD(右)" width="100%">
+
 <img src="cars/06_phantom_strider/compare_draft_vs_cad.png" alt="PHANTOM-STRIDER 下書きとCADの比較" width="100%">
 
 ### 07 IRON-RONIN 77
 
 <img src="img/07.jpg" alt="IRON-RONIN 77 コンセプト画像" width="480">
+
+<img src="assets/gallery/07.jpg" alt="IRON-RONIN 77 3D下書き(左)とCAD(右)" width="100%">
 
 <img src="cars/07_iron_ronin/compare_draft_vs_cad.png" alt="IRON-RONIN 77 下書きとCADの比較" width="100%">
 
@@ -96,17 +109,23 @@
 
 <img src="img/08.jpg" alt="CHITIN-R コンセプト画像" width="480">
 
+<img src="assets/gallery/08.jpg" alt="CHITIN-R 3D下書き(左)とCAD(右)" width="100%">
+
 <img src="cars/08_chitin_r/compare_draft_vs_cad.png" alt="CHITIN-R 下書きとCADの比較" width="100%">
 
 ### 09 NOMAD-BOX 4X4
 
 <img src="img/09.jpg" alt="NOMAD-BOX 4X4 コンセプト画像" width="480">
 
+<img src="assets/gallery/09.jpg" alt="NOMAD-BOX 4X4 3D下書き(左)とCAD(右)" width="100%">
+
 <img src="cars/09_nomad_box/compare_draft_vs_cad.png" alt="NOMAD-BOX 4X4 下書きとCADの比較" width="100%">
 
 ### 10 SOLARIS-ZERO
 
 <img src="img/10.jpg" alt="SOLARIS-ZERO コンセプト画像" width="480">
+
+<img src="assets/gallery/10.jpg" alt="SOLARIS-ZERO 3D下書き(左)とCAD(右)" width="100%">
 
 <img src="cars/10_solaris_zero/compare_draft_vs_cad.png" alt="SOLARIS-ZERO 下書きとCADの比較" width="100%">
 
@@ -140,7 +159,7 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ~~~sh
 uv run scripts/validate.py
-uv run scripts/lint_readme_polish.py --repo . --require-demo
+uv run scripts/lint_readme_polish.py --repo .
 ~~~
 
 同じ確認をCIで push のたびに実行します。
