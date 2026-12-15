@@ -46,6 +46,70 @@ Dimensions are the STEP bounding box in millimetres. IoU is the silhouette inter
 
 [Manifest with SHA-256 of every file](cars/manifest.json)
 
+## 🖼️ Gallery
+
+Each vehicle: the AI concept image, then the draft (left) beside the CAD (right).
+
+### 01 KAGERO-86
+
+<img src="img/01.jpg" alt="KAGERO-86 concept image" width="480">
+
+<img src="cars/01_kagero86/compare_draft_vs_cad.png" alt="KAGERO-86 draft vs CAD" width="100%">
+
+### 02 SAND-VIPER X
+
+<img src="img/02.jpg" alt="SAND-VIPER X concept image" width="480">
+
+<img src="cars/02_sand_viper/compare_draft_vs_cad.png" alt="SAND-VIPER X draft vs CAD" width="100%">
+
+### 03 MAME-GT9
+
+<img src="img/03.jpg" alt="MAME-GT9 concept image" width="480">
+
+<img src="cars/03_mame_gt9/compare_draft_vs_cad.png" alt="MAME-GT9 draft vs CAD" width="100%">
+
+### 04 FROST-HUSKY 6X6
+
+<img src="img/04.jpg" alt="FROST-HUSKY 6X6 concept image" width="480">
+
+<img src="cars/04_frost_husky/compare_draft_vs_cad.png" alt="FROST-HUSKY 6X6 draft vs CAD" width="100%">
+
+### 05 AKATSUKI-V12
+
+<img src="img/05.jpg" alt="AKATSUKI-V12 concept image" width="480">
+
+<img src="cars/05_akatsuki/compare_draft_vs_cad.png" alt="AKATSUKI-V12 draft vs CAD" width="100%">
+
+### 06 PHANTOM-STRIDER
+
+<img src="img/06.jpg" alt="PHANTOM-STRIDER concept image" width="480">
+
+<img src="cars/06_phantom_strider/compare_draft_vs_cad.png" alt="PHANTOM-STRIDER draft vs CAD" width="100%">
+
+### 07 IRON-RONIN 77
+
+<img src="img/07.jpg" alt="IRON-RONIN 77 concept image" width="480">
+
+<img src="cars/07_iron_ronin/compare_draft_vs_cad.png" alt="IRON-RONIN 77 draft vs CAD" width="100%">
+
+### 08 CHITIN-R
+
+<img src="img/08.jpg" alt="CHITIN-R concept image" width="480">
+
+<img src="cars/08_chitin_r/compare_draft_vs_cad.png" alt="CHITIN-R draft vs CAD" width="100%">
+
+### 09 NOMAD-BOX 4X4
+
+<img src="img/09.jpg" alt="NOMAD-BOX 4X4 concept image" width="480">
+
+<img src="cars/09_nomad_box/compare_draft_vs_cad.png" alt="NOMAD-BOX 4X4 draft vs CAD" width="100%">
+
+### 10 SOLARIS-ZERO
+
+<img src="img/10.jpg" alt="SOLARIS-ZERO concept image" width="480">
+
+<img src="cars/10_solaris_zero/compare_draft_vs_cad.png" alt="SOLARIS-ZERO draft vs CAD" width="100%">
+
 ## 🧰 File formats
 
 |File|Use|
