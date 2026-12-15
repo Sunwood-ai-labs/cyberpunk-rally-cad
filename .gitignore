@@ -8,3 +8,9 @@
 !/img/
 !/vendor/
 !/cars/
+!/assets/
+!/scripts/
+!/.github/
+!/.readme-polish.json
+!/CONTRIBUTING.md
+!/README.ja.md
