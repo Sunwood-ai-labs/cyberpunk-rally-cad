@@ -1,0 +1,722 @@
+[
+ {
+  "id": "01",
+  "name": "KAGERO-86",
+  "valid_solids": 169,
+  "dimensions_xyz_mm": [
+   109.0,
+   75.6101595401764,
+   198.1
+  ],
+  "iou": {
+   "top": 0.965735804855931,
+   "side": 0.9705657757723013,
+   "front": 0.9379565359595886
+  },
+  "path": "cars/01_kagero86",
+  "files": {
+   "model.sc": {
+    "path": "cars/01_kagero86/model.sc",
+    "sha256": "0bad6ec4eaa17e92db88b8dc89be942a36d0f1842f802a867e73fd9ceb6a1eef"
+   },
+   "model.step": {
+    "path": "cars/01_kagero86/model.step",
+    "sha256": "3ca11ce853499531a6bc9807f8b6b4e17f531af29dbf6ed6ad9f060ea86dfe4c"
+   },
+   "model.stl": {
+    "path": "cars/01_kagero86/model.stl",
+    "sha256": "0d080d07c864ed327d3e1e7b776b2405ebe1f6ca83db5a7ad32a96e37f83465e"
+   },
+   "model.glb": {
+    "path": "cars/01_kagero86/model.glb",
+    "sha256": "a3666f4e12ad647ff961f0e79f80146a4307860f416930ccbf2d0317804ce5a2"
+   },
+   "model.json": {
+    "path": "cars/01_kagero86/model.json",
+    "sha256": "96855a4635ae583b66c203a700cc52db5b97cae426055c2e9e231221ec392373"
+   },
+   "draft.glb": {
+    "path": "cars/01_kagero86/draft.glb",
+    "sha256": "ed233d280952691fed25f3a585a035ecd695ffaf015b9eb1dc73206468ea47cf"
+   },
+   "checks.json": {
+    "path": "cars/01_kagero86/checks.json",
+    "sha256": "f580d3470f76d9d36dcbe95aef8b5211bd1d5642d80215a774122ec837a75515"
+   },
+   "measurements.json": {
+    "path": "cars/01_kagero86/measurements.json",
+    "sha256": "00c38de4154da122ceb2a120fcd5a8f6454573ba09336fccd55d3ed1a84284a0"
+   },
+   "parts.json": {
+    "path": "cars/01_kagero86/parts.json",
+    "sha256": "b8ddafe60a890a076a1f9de1d6f4b20fdf146f0f5418fa5c9acbcb8d82564ad9"
+   },
+   "compare_draft_vs_cad.png": {
+    "path": "cars/01_kagero86/compare_draft_vs_cad.png",
+    "sha256": "cdf669ad204210586c82c68d2f15193062d9310329fccbecf06881d323962bc9"
+   },
+   "cad_parts_and_overlay.png": {
+    "path": "cars/01_kagero86/cad_parts_and_overlay.png",
+    "sha256": "a01e33c200a86869085a90e46b7625bbe449e25818ada2b08f5e5f320eb09fea"
+   }
+  },
+  "full": "KAGERO-86 (Neo-Tokyo Group B Wedge Hatchback)",
+  "img": "img/01.jpg",
+  "sizes": {
+   "model.step": 1395941,
+   "model.stl": 5691884,
+   "model.glb": 2078112,
+   "model.sc": 315741
+  },
+  "group": "rally",
+  "no": 1
+ },
+ {
+  "id": "02",
+  "name": "SAND-VIPER X",
+  "valid_solids": 242,
+  "dimensions_xyz_mm": [
+   109.5,
+   105.68986534091647,
+   198.0
+  ],
+  "iou": {
+   "top": 0.925623717501399,
+   "side": 0.9048958294785923,
+   "front": 0.9379991646849243
+  },
+  "path": "cars/02_sand_viper",
+  "files": {
+   "model.sc": {
+    "path": "cars/02_sand_viper/model.sc",
+    "sha256": "5ba203bc6a27ad7a4c3e3ab95cea61d5e061a00d4f59f507195262ef19a195d0"
+   },
+   "model.step": {
+    "path": "cars/02_sand_viper/model.step",
+    "sha256": "73881ccb856a1dbf5d7a2a184cb7a7a7a75ae060ade7736a6aa64d4c391eedb3"
+   },
+   "model.stl": {
+    "path": "cars/02_sand_viper/model.stl",
+    "sha256": "3d6c09341d89b85b67ea00a48aaae33ec05480a0365591df6fff1f429dbf1932"
+   },
+   "model.glb": {
+    "path": "cars/02_sand_viper/model.glb",
+    "sha256": "6a2891b807314d903fd163641aa68606b47b630b961ac26f33ab84dc90505397"
+   },
+   "model.json": {
+    "path": "cars/02_sand_viper/model.json",
+    "sha256": "74cbdeb045ddd4b499f24b88e9f713f1ab530fb27368f35397008818b2ee5a69"
+   },
+   "draft.glb": {
+    "path": "cars/02_sand_viper/draft.glb",
+    "sha256": "4a971302aef096b01560ad0c5d9bb551986fa18b8f1f14e3ea7aa3dbec743a68"
+   },
+   "checks.json": {
+    "path": "cars/02_sand_viper/checks.json",
+    "sha256": "676432023775018b9d6108f30d605577cfe9c3ae0c9333157591d334c4db7d9d"
+   },
+   "measurements.json": {
+    "path": "cars/02_sand_viper/measurements.json",
+    "sha256": "d22005f782e9c720e58a0d8074f97cef727f229604f279ca8d97e1e56ba6abb9"
+   },
+   "parts.json": {
+    "path": "cars/02_sand_viper/parts.json",
+    "sha256": "a3b12b222c90c8b37e20b1a0237f83bb38b93d01a0e3f0ace029ab6f7346ff99"
+   },
+   "compare_draft_vs_cad.png": {
+    "path": "cars/02_sand_viper/compare_draft_vs_cad.png",
+    "sha256": "4199c54fc6eba6daeef6be15d17b3c58bc910242c36abcfa35871aa9ffa4c71c"
+   },
+   "cad_parts_and_overlay.png": {
+    "path": "cars/02_sand_viper/cad_parts_and_overlay.png",
+    "sha256": "705695ae8e738b8fd0c1d04b8a7fd60e2177a4fc0187e60805fbc72be39b2384"
+   }
+  },
+  "full": "SAND-VIPER X (Nomad Exo-Frame Baja Buggy)",
+  "img": "img/02.jpg",
+  "sizes": {
+   "model.step": 3107389,
+   "model.stl": 8309484,
+   "model.glb": 2996868,
+   "model.sc": 625689
+  },
+  "group": "rally",
+  "no": 2
+ },
+ {
+  "id": "03",
+  "name": "MAME-GT9",
+  "valid_solids": 253,
+  "dimensions_xyz_mm": [
+   115.25849103927612,
+   111.4461747563156,
+   198.5
+  ],
+  "iou": {
+   "top": 0.9580113128539133,
+   "side": 0.9653079592631033,
+   "front": 0.9413537216100742
+  },
+  "path": "cars/03_mame_gt9",
+  "files": {
+   "model.sc": {
+    "path": "cars/03_mame_gt9/model.sc",
+    "sha256": "b7ed73f8119982887d8852decf582c84e1fa777bf78185c2eb245f946ba0c8d9"
+   },
+   "model.step": {
+    "path": "cars/03_mame_gt9/model.step",
+    "sha256": "734dd14797374736111a24756a3e3095b1c7ac47554f129a32db204afcc4ed4d"
+   },
+   "model.stl": {
+    "path": "cars/03_mame_gt9/model.stl",
+    "sha256": "478378c9336fcbb7fff97f539e1b1c8ba786ea8b68ed998b081a1938af7ee7bf"
+   },
+   "model.glb": {
+    "path": "cars/03_mame_gt9/model.glb",
+    "sha256": "31cd1f876d2ab7c62ab66078f6265acf3f06d16da619ab3a8d5ab6e392b6e752"
+   },
+   "model.json": {
+    "path": "cars/03_mame_gt9/model.json",
+    "sha256": "39e0db1eb6d73b11bb1c56b8d288d605214b66578b894777b25b983e0bcf5c88"
+   },
+   "draft.glb": {
+    "path": "cars/03_mame_gt9/draft.glb",
+    "sha256": "ce6c143d7cdec7b0184d2aa2bbfe15fe6de31bb1a5c58b672d0b112f4786465a"
+   },
+   "checks.json": {
+    "path": "cars/03_mame_gt9/checks.json",
+    "sha256": "d74453790c554bc9fbdffb1028ece1c4766b874b19b2748d968f5871b8a93e96"
+   },
+   "measurements.json": {
+    "path": "cars/03_mame_gt9/measurements.json",
+    "sha256": "5d05cd09fb46585ef5a00d4f1c13508f13ad017d71e2899ba1ab278d1c779566"
+   },
+   "parts.json": {
+    "path": "cars/03_mame_gt9/parts.json",
+    "sha256": "326038b5cc68a0e7aa434b8bcd9c1932289fa8ced30d3b432abfd677e7bf2cbf"
+   },
+   "compare_draft_vs_cad.png": {
+    "path": "cars/03_mame_gt9/compare_draft_vs_cad.png",
+    "sha256": "7f697cfa093cf221154b86ce39cc9ef659694537b67cb4f26f0a83e34e2ea424"
+   },
+   "cad_parts_and_overlay.png": {
+    "path": "cars/03_mame_gt9/cad_parts_and_overlay.png",
+    "sha256": "7bbb8eaa67a24a8b54803c5faa66266341563eb5f3543490fa8ef4f23bb6d591"
+   }
+  },
+  "full": "MAME-GT9 (Shibuya Micro Kei-Car Rally)",
+  "img": "img/03.jpg",
+  "sizes": {
+   "model.step": 3931087,
+   "model.stl": 7651484,
+   "model.glb": 2784720,
+   "model.sc": 707400
+  },
+  "group": "rally",
+  "no": 3
+ },
+ {
+  "id": "04",
+  "name": "FROST-HUSKY 6X6",
+  "valid_solids": 322,
+  "dimensions_xyz_mm": [
+   99.0,
+   96.58732157467522,
+   199.5
+  ],
+  "iou": {
+   "top": 0.9563884919921126,
+   "side": 0.9503687847421346,
+   "front": 0.9130312147423844
+  },
+  "path": "cars/04_frost_husky",
+  "files": {
+   "model.sc": {
+    "path": "cars/04_frost_husky/model.sc",
+    "sha256": "9ff88644716b4286329a9622acbe48f05198ab2dc4d09ff4cf49a30389e4dcab"
+   },
+   "model.step": {
+    "path": "cars/04_frost_husky/model.step",
+    "sha256": "413a096da94cfacc53caa2e0a8bdf091c05f5b4dd21c83dc42fd9050a7bf5868"
+   },
+   "model.stl": {
+    "path": "cars/04_frost_husky/model.stl",
+    "sha256": "1364fe6ea7a851cd2c895a1990a6817d73dd53d0f845b21f21e93f678b9bb83b"
+   },
+   "model.glb": {
+    "path": "cars/04_frost_husky/model.glb",
+    "sha256": "1df80086c8c5d36d3c34a3134fee393b483115b1d100d3a1ae047738e4518594"
+   },
+   "model.json": {
+    "path": "cars/04_frost_husky/model.json",
+    "sha256": "36b3e7e733fab3aa248dc697be0054cc2fad2bcc059bddd19112745a26e22abb"
+   },
+   "draft.glb": {
+    "path": "cars/04_frost_husky/draft.glb",
+    "sha256": "b0924eca1deed3200952598f28e05363ea4836db26d9b1bee73a494db143d80a"
+   },
+   "checks.json": {
+    "path": "cars/04_frost_husky/checks.json",
+    "sha256": "750200778f088f4ae798a3d389e53c749960db068e3469a1c27824974f284678"
+   },
+   "measurements.json": {
+    "path": "cars/04_frost_husky/measurements.json",
+    "sha256": "11b26ab78878a1fc4b9fc8de3ba803bd1eb8e1970ae36f965c0210b17ff5084e"
+   },
+   "parts.json": {
+    "path": "cars/04_frost_husky/parts.json",
+    "sha256": "b6f68a099f33792d61c4f39bfbb5e3e6cd03dfbc2b3cfeb1729bcde66fd75dec"
+   },
+   "compare_draft_vs_cad.png": {
+    "path": "cars/04_frost_husky/compare_draft_vs_cad.png",
+    "sha256": "16a1b3028de1c6321a664156c2496e01a6afb6c450415eb485e7be3b0cacefa6"
+   },
+   "cad_parts_and_overlay.png": {
+    "path": "cars/04_frost_husky/cad_parts_and_overlay.png",
+    "sha256": "00aaa4a6b92de0729dffd8c8e8b4ddd43140c6c1eea58f49edf8af574050658a"
+   }
+  },
+  "full": "FROST-HUSKY 6X6 (Siberian Arctic 6-Wheel Rally Coupe)",
+  "img": "img/04.jpg",
+  "sizes": {
+   "model.step": 2300316,
+   "model.stl": 5822084,
+   "model.glb": 2060112,
+   "model.sc": 463876
+  },
+  "group": "rally",
+  "no": 4
+ },
+ {
+  "id": "05",
+  "name": "AKATSUKI-V12",
+  "valid_solids": 168,
+  "dimensions_xyz_mm": [
+   101.8436264038086,
+   71.55125071938059,
+   197.5
+  ],
+  "iou": {
+   "top": 0.9617732558139535,
+   "side": 0.9416125517267442,
+   "front": 0.9222624461766515
+  },
+  "path": "cars/05_akatsuki",
+  "files": {
+   "model.sc": {
+    "path": "cars/05_akatsuki/model.sc",
+    "sha256": "3b09dc38aa38d1da8c5132f6887bfc57b6642d004681d7c6a5712d2bf57fb9fa"
+   },
+   "model.step": {
+    "path": "cars/05_akatsuki/model.step",
+    "sha256": "5a122a9fab98633e89a65b3b8126009aeecd1aa9c595a04050af51f939aa914a"
+   },
+   "model.stl": {
+    "path": "cars/05_akatsuki/model.stl",
+    "sha256": "c2fed910b18c7c191fec586aee6d66a9294b68946415916421a3b4118c436a31"
+   },
+   "model.glb": {
+    "path": "cars/05_akatsuki/model.glb",
+    "sha256": "b69f047fe4121b5be9dc72bb5ec642d5160c02e5a94d13d6418f566820552148"
+   },
+   "model.json": {
+    "path": "cars/05_akatsuki/model.json",
+    "sha256": "761b2de95cc6b4ca7274d4d9cd5238b4779512bb18cde9eeae39da635d159e5d"
+   },
+   "draft.glb": {
+    "path": "cars/05_akatsuki/draft.glb",
+    "sha256": "b1767726ac4790a1c4c6011240a0168bab794a1147cf960165239232279d5a67"
+   },
+   "checks.json": {
+    "path": "cars/05_akatsuki/checks.json",
+    "sha256": "595392940778ecf2e895b44468ea87dca9ea2027a63e403216f969d1e75ad741"
+   },
+   "measurements.json": {
+    "path": "cars/05_akatsuki/measurements.json",
+    "sha256": "30e595e6663ff5feec8756f477c220d86d22c0db9eabca30d40d9a107f4d9cb2"
+   },
+   "parts.json": {
+    "path": "cars/05_akatsuki/parts.json",
+    "sha256": "ed03e427a36a2d99fa39d54606fb7de8ae7a1addf9dbdad6ee2066a26f1510db"
+   },
+   "compare_draft_vs_cad.png": {
+    "path": "cars/05_akatsuki/compare_draft_vs_cad.png",
+    "sha256": "ee19d9b72c05fc166cf6844400918cbb2dbd0d18e944eccb9caa40962abfb4cd"
+   },
+   "cad_parts_and_overlay.png": {
+    "path": "cars/05_akatsuki/cad_parts_and_overlay.png",
+    "sha256": "60269572f00578386bdfb0ca4b46c95ec8a328dc1e4f10b14b1ba893daad525c"
+   }
+  },
+  "full": "AKATSUKI-V12 (Neo-Osaka Kaido Cyber Rally Coupe)",
+  "img": "img/05.jpg",
+  "sizes": {
+   "model.step": 1451433,
+   "model.stl": 13589784,
+   "model.glb": 4896392,
+   "model.sc": 329506
+  },
+  "group": "rally",
+  "no": 5
+ },
+ {
+  "id": "06",
+  "name": "PHANTOM-STRIDER",
+  "valid_solids": 157,
+  "dimensions_xyz_mm": [
+   104.95,
+   63.125,
+   199.55078701972963
+  ],
+  "iou": {
+   "top": 0.9580943145539611,
+   "side": 0.9705556754649195,
+   "front": 0.9612689762553522
+  },
+  "path": "cars/06_phantom_strider",
+  "files": {
+   "model.sc": {
+    "path": "cars/06_phantom_strider/model.sc",
+    "sha256": "96f311346bd30fc5f38b964081c58e3826199d9648e30661d0c844bd8a6a4d36"
+   },
+   "model.step": {
+    "path": "cars/06_phantom_strider/model.step",
+    "sha256": "8b529789e36ee6f463b86832786fda049785c3112a65ab5c389ca3e29cb95c25"
+   },
+   "model.stl": {
+    "path": "cars/06_phantom_strider/model.stl",
+    "sha256": "c5ece68dd6e7ab7e3c81f3616c680a8abe2d6d93bab1767261a8ec5656bd6bf2"
+   },
+   "model.glb": {
+    "path": "cars/06_phantom_strider/model.glb",
+    "sha256": "8b9d08fba25d05e6b9aeae1558df720eea016abebc8bfebeba3f67d28d0f8bf8"
+   },
+   "model.json": {
+    "path": "cars/06_phantom_strider/model.json",
+    "sha256": "27d064268a12cb31bcc50e8e0627e8fd7278ac2c8c9b992d61124df73b589b02"
+   },
+   "draft.glb": {
+    "path": "cars/06_phantom_strider/draft.glb",
+    "sha256": "147a2f436f1f64c55e99e1b2c873338f15d3b7fcc6f0c69cd115d13ca42fb5f2"
+   },
+   "checks.json": {
+    "path": "cars/06_phantom_strider/checks.json",
+    "sha256": "fd625225d7cec687c85bf0511f9fb394cbf57f67d938917793c119b80e59841f"
+   },
+   "measurements.json": {
+    "path": "cars/06_phantom_strider/measurements.json",
+    "sha256": "13ccae9126da1d6db149a86ccc9c3dc73e97cbc68c6badcad59e15d8f13e1f89"
+   },
+   "parts.json": {
+    "path": "cars/06_phantom_strider/parts.json",
+    "sha256": "68488c47d258ff45a5ff45ac4bc18ca6c48e707a9fed2ff0bccb9a9f356a9310"
+   },
+   "compare_draft_vs_cad.png": {
+    "path": "cars/06_phantom_strider/compare_draft_vs_cad.png",
+    "sha256": "a92ee541b4f59aff056a16525959da79a911e48ee294057b49bbd145243c9508"
+   },
+   "cad_parts_and_overlay.png": {
+    "path": "cars/06_phantom_strider/cad_parts_and_overlay.png",
+    "sha256": "d4615a0d59b35d875773ad5f73756c0cb838bd96ec541c047bfb6ca90110641d"
+   }
+  },
+  "full": "PHANTOM-STRIDER (Stealth Faceted Active-Aero Rally)",
+  "img": "img/06.jpg",
+  "sizes": {
+   "model.step": 1594426,
+   "model.stl": 8351884,
+   "model.glb": 2933456,
+   "model.sc": 304374
+  },
+  "group": "rally",
+  "no": 6
+ },
+ {
+  "id": "07",
+  "name": "IRON-RONIN 77",
+  "valid_solids": 158,
+  "dimensions_xyz_mm": [
+   98.5,
+   85.70908412600969,
+   198.5
+  ],
+  "iou": {
+   "top": 0.9587190777573831,
+   "side": 0.9459819781213917,
+   "front": 0.937342740145049
+  },
+  "path": "cars/07_iron_ronin",
+  "files": {
+   "model.sc": {
+    "path": "cars/07_iron_ronin/model.sc",
+    "sha256": "7f54a1f2fd8345c28a513543eceb578a4faa2e27cc3abc1a2fb417a7e0c4d39f"
+   },
+   "model.step": {
+    "path": "cars/07_iron_ronin/model.step",
+    "sha256": "d9ec8006cc55da342a9ab1e3cdb832371bf7832f8a98571108e1c6294d0d8d60"
+   },
+   "model.stl": {
+    "path": "cars/07_iron_ronin/model.stl",
+    "sha256": "8812bc2d5f5196dddbc6fb97dff5529db25932cf6d75ff1a59d9ac1b9bb0e7fd"
+   },
+   "model.glb": {
+    "path": "cars/07_iron_ronin/model.glb",
+    "sha256": "bd55084b6e8dc779ed9078fb776dc2a14caa86e9e3cc93a5a10e4a6759c59902"
+   },
+   "model.json": {
+    "path": "cars/07_iron_ronin/model.json",
+    "sha256": "aabfee3a0a0cc5d246a0c2548918887e6edd762acf0861e8c4e0e00f2043092f"
+   },
+   "draft.glb": {
+    "path": "cars/07_iron_ronin/draft.glb",
+    "sha256": "9979b26ce78599bb5f124f07ef4b0acda0961d7fbda78f15db35137b57f5f814"
+   },
+   "checks.json": {
+    "path": "cars/07_iron_ronin/checks.json",
+    "sha256": "da7aba6c678538a2b125d65932d0c3606cef9372fcf3513ba47677cfcdaf6267"
+   },
+   "measurements.json": {
+    "path": "cars/07_iron_ronin/measurements.json",
+    "sha256": "65c9995199ab11c09d48e06e6bf8c9045ddfa7b30aac23e6c67ebb0e22af6f0a"
+   },
+   "parts.json": {
+    "path": "cars/07_iron_ronin/parts.json",
+    "sha256": "b9a6e255139e82a87a98a0e33274739b13e6260921a52ba11ac3f4c243726967"
+   },
+   "compare_draft_vs_cad.png": {
+    "path": "cars/07_iron_ronin/compare_draft_vs_cad.png",
+    "sha256": "9d060fa9a6ef33909d0cffef0dc60c66e5fc90f031597f4233bcb96a93bb26c0"
+   },
+   "cad_parts_and_overlay.png": {
+    "path": "cars/07_iron_ronin/cad_parts_and_overlay.png",
+    "sha256": "b338e920125c289adcf274f7e0a75256733d59e8d57555e8259152afdceddda0"
+   }
+  },
+  "full": "IRON-RONIN 77 (Cyber-Muscle Fastback Off-Road Rally)",
+  "img": "img/07.jpg",
+  "sizes": {
+   "model.step": 2420044,
+   "model.stl": 23776784,
+   "model.glb": 8273868,
+   "model.sc": 541659
+  },
+  "group": "rally",
+  "no": 7
+ },
+ {
+  "id": "08",
+  "name": "CHITIN-R",
+  "valid_solids": 241,
+  "dimensions_xyz_mm": [
+   122.1,
+   84.76431973989878,
+   199.30000009999998
+  ],
+  "iou": {
+   "top": 0.9523694162136611,
+   "side": 0.9665898808438707,
+   "front": 0.9446610580812166
+  },
+  "path": "cars/08_chitin_r",
+  "files": {
+   "model.sc": {
+    "path": "cars/08_chitin_r/model.sc",
+    "sha256": "168229e6206b2913c57cfa1c1934e74eb62a6e89dc67adbc2c167f82a5952427"
+   },
+   "model.step": {
+    "path": "cars/08_chitin_r/model.step",
+    "sha256": "fb04ab0db0730d64e5b065bc4bc87c8e27855b6814192f1ca2ab3c3e5587b6c1"
+   },
+   "model.stl": {
+    "path": "cars/08_chitin_r/model.stl",
+    "sha256": "96a8c84ab0091789404efb9f127d3fc69ce59c88126326f0bb58812151d7aa14"
+   },
+   "model.glb": {
+    "path": "cars/08_chitin_r/model.glb",
+    "sha256": "048c87095df52d27cc53345e89b9a0d4100de7181d954ba51add2e5d2e0841af"
+   },
+   "model.json": {
+    "path": "cars/08_chitin_r/model.json",
+    "sha256": "9d43910bc782f1db61208bc3b4344267d9f435f8ec269a3907d49a974ca08d24"
+   },
+   "draft.glb": {
+    "path": "cars/08_chitin_r/draft.glb",
+    "sha256": "57b5359f4668d2b03261674098a0e38fd6d75dd6df430db4ef6791734fe864f0"
+   },
+   "checks.json": {
+    "path": "cars/08_chitin_r/checks.json",
+    "sha256": "c5e80135e9a534c4403451eafe7d084e7b432c0f35084c2e49f7b72e4e96a763"
+   },
+   "measurements.json": {
+    "path": "cars/08_chitin_r/measurements.json",
+    "sha256": "7be1b26e6ad58e0d9e94c0d0d869c53d28f38259f47dce2e40acd2986a114c7a"
+   },
+   "parts.json": {
+    "path": "cars/08_chitin_r/parts.json",
+    "sha256": "93e8cbf91780997174905a3bd1b90f08430f65a38942e2e461ed95c58c9645c0"
+   },
+   "compare_draft_vs_cad.png": {
+    "path": "cars/08_chitin_r/compare_draft_vs_cad.png",
+    "sha256": "4608fb6e7220e53efde40af0c66a12d8c83ba1e5f65d9b000d3874732ec31dbf"
+   },
+   "cad_parts_and_overlay.png": {
+    "path": "cars/08_chitin_r/cad_parts_and_overlay.png",
+    "sha256": "c975a818791435cb2723b65c1b8d067fea66a645a0b6fc58bfcd463faf5beecd"
+   }
+  },
+  "full": "CHITIN-R (Biopunk Neo-Organic Aero Rally Prototype)",
+  "img": "img/08.jpg",
+  "sizes": {
+   "model.step": 2038841,
+   "model.stl": 14585284,
+   "model.glb": 5002308,
+   "model.sc": 447335
+  },
+  "group": "rally",
+  "no": 8
+ },
+ {
+  "id": "09",
+  "name": "NOMAD-BOX 4X4",
+  "valid_solids": 190,
+  "dimensions_xyz_mm": [
+   103.0,
+   112.4840715288582,
+   198.87339973449707
+  ],
+  "iou": {
+   "top": 0.9556157989228007,
+   "side": 0.9299661694657194,
+   "front": 0.9311380598243869
+  },
+  "path": "cars/09_nomad_box",
+  "files": {
+   "model.sc": {
+    "path": "cars/09_nomad_box/model.sc",
+    "sha256": "8117da8db0c387a8856ed1043c6148c5295c94c28611827a8894ce882700e2a0"
+   },
+   "model.step": {
+    "path": "cars/09_nomad_box/model.step",
+    "sha256": "9bd0fc9b62b8d7f140d6d6778c7321b827be2e7f67f8ec573fdeff6b8eafa75f"
+   },
+   "model.stl": {
+    "path": "cars/09_nomad_box/model.stl",
+    "sha256": "c1a6b0746cb1d4ec4a5f5bca87b3c9db30a5f9b0bf429035b9fd2b849d816a11"
+   },
+   "model.glb": {
+    "path": "cars/09_nomad_box/model.glb",
+    "sha256": "08dd588b5a2ce52df64962a71540c46225c68e7d99cb8c1912b400b6b9913c2d"
+   },
+   "model.json": {
+    "path": "cars/09_nomad_box/model.json",
+    "sha256": "d6396619cc1634c28569b4390e126daa68f52ad9e5641d970fa295d2d0e8e90a"
+   },
+   "draft.glb": {
+    "path": "cars/09_nomad_box/draft.glb",
+    "sha256": "ab96cdb79ad54b371b3047b7bbdc1cd29868d4d3f76b1660b68209e1fcac82da"
+   },
+   "checks.json": {
+    "path": "cars/09_nomad_box/checks.json",
+    "sha256": "491fed3fbe1a6a91e1d537aafa376f23e1dbfaa649cfa2a37795e54168a83e34"
+   },
+   "measurements.json": {
+    "path": "cars/09_nomad_box/measurements.json",
+    "sha256": "63ec6ce6670d6b5c71db5da37e7e8b22747060a4baeea45419a2e8399107151c"
+   },
+   "parts.json": {
+    "path": "cars/09_nomad_box/parts.json",
+    "sha256": "dbdffbe2885fbb516edfee8b4f66abc0e020a57948e125b59c2f81639a5fe91e"
+   },
+   "compare_draft_vs_cad.png": {
+    "path": "cars/09_nomad_box/compare_draft_vs_cad.png",
+    "sha256": "ce4dceb76456bb3269bcaac173a7ae51e99463fde00b1f00569e2d2d15027c0b"
+   },
+   "cad_parts_and_overlay.png": {
+    "path": "cars/09_nomad_box/cad_parts_and_overlay.png",
+    "sha256": "d9830d2fbaaf0a366f000d1cab537831df71cde0b1e532038aa82d921b41568c"
+   }
+  },
+  "full": "NOMAD-BOX 4X4 (Cyberpunk Dakar Raid Rally Van)",
+  "img": "img/09.jpg",
+  "sizes": {
+   "model.step": 1225129,
+   "model.stl": 8279684,
+   "model.glb": 2966240,
+   "model.sc": 287916
+  },
+  "group": "rally",
+  "no": 9
+ },
+ {
+  "id": "10",
+  "name": "SOLARIS-ZERO",
+  "valid_solids": 143,
+  "dimensions_xyz_mm": [
+   108.74,
+   66.25999999999999,
+   198.45
+  ],
+  "iou": {
+   "top": 0.9664524469759425,
+   "side": 0.9623212586699025,
+   "front": 0.9214454876088979
+  },
+  "path": "cars/10_solaris_zero",
+  "files": {
+   "model.sc": {
+    "path": "cars/10_solaris_zero/model.sc",
+    "sha256": "ee6c18eb06694e7ddbe7505d8da9dbe73a139f998050528689d6aee32603bf24"
+   },
+   "model.step": {
+    "path": "cars/10_solaris_zero/model.step",
+    "sha256": "a0f9f6c10bffc8d7b1a317c5251a38dce76c98f31a3c5c35f58dedc43655daa6"
+   },
+   "model.stl": {
+    "path": "cars/10_solaris_zero/model.stl",
+    "sha256": "2714a266eeb17beac9b1efd1b2fbc2202412edfc1ee10f010ed2f7494d666e3c"
+   },
+   "model.glb": {
+    "path": "cars/10_solaris_zero/model.glb",
+    "sha256": "57524280dc57d5de1fabf497e0e9f4f6f8b70dc2e5e36d1dccf82de1ceca768e"
+   },
+   "model.json": {
+    "path": "cars/10_solaris_zero/model.json",
+    "sha256": "013da48a25abbd25bad1b67ffda4a93fd5fa3603ba55b7a2b5e9ec2a6ea6ca19"
+   },
+   "draft.glb": {
+    "path": "cars/10_solaris_zero/draft.glb",
+    "sha256": "6babdc5520415cb29b17575f1169653b9218f91a7fb7eb1d76a2f4ae5785a7e8"
+   },
+   "checks.json": {
+    "path": "cars/10_solaris_zero/checks.json",
+    "sha256": "83b1f73d6c84062c195cfb1211243af02a4fb3c666b1c6a8ae63f9b6b128d64a"
+   },
+   "measurements.json": {
+    "path": "cars/10_solaris_zero/measurements.json",
+    "sha256": "0d81c18b096a1ae4aae53f6af95d57b542809e6cf493d42a1b1403e0421073d8"
+   },
+   "parts.json": {
+    "path": "cars/10_solaris_zero/parts.json",
+    "sha256": "85eebdd52cb8791bff9367b1c22d14d9c94554b7af35ba2680b3670eb0deefde"
+   },
+   "compare_draft_vs_cad.png": {
+    "path": "cars/10_solaris_zero/compare_draft_vs_cad.png",
+    "sha256": "c1d1f83bb3133fb69174efadfc5ac98b81c28ef5694d766aecaeee0e1e2766d2"
+   },
+   "cad_parts_and_overlay.png": {
+    "path": "cars/10_solaris_zero/cad_parts_and_overlay.png",
+    "sha256": "aa34b57ab3838af9bab82be9adfacd75eed37b3a43514017c28f5d0248a0ce6b"
+   }
+  },
+  "full": "SOLARIS-ZERO (Retro-Futuristic Wedge Stratos Cyber Rally)",
+  "img": "img/10.jpg",
+  "sizes": {
+   "model.step": 1432937,
+   "model.stl": 15269084,
+   "model.glb": 5387764,
+   "model.sc": 305561
+  },
+  "group": "rally",
+  "no": 10
+ }
+]

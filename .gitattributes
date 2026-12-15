@@ -1,0 +1,4 @@
+cars/** -text
+*.glb binary
+*.step -text
+*.stl binary
